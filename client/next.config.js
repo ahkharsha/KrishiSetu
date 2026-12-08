@@ -37,6 +37,14 @@ const nextConfig = {
       // Only keep this if you actually installed 'fake-indexeddb'
       // indexedDB: require.resolve('fake-indexeddb') 
     }
+    config.resolve.alias = {
+      ...config.resolve.alias,
+      '@x402/core/client': false,
+      '@x402/evm/upto/client': false,
+      '@x402/evm/exact/client': false,
+      '@x402/svm/exact/client': false,
+      '@x402/evm': false,
+    }
     return config
   }
 }
