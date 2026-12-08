@@ -1,5 +1,6 @@
 # KrishiSetu - Agricultural Supply-Chain Provenance, IoT Telemetry & DAO Platform
 
+[![Live App](https://img.shields.io/badge/Live%20App-Vercel-black)](https://krishisetu-dao.vercel.app)
 [![Smart Contract](https://img.shields.io/badge/Contract-Curtis%20Testnet-blue)](https://curtis.explorer.caldera.xyz/address/0xA79974A617cFD0658bCedD0821A46255d5Df57c9)
 [![Solidity](https://img.shields.io/badge/Solidity-0.8.20-363636)](./contract/contracts/KrishiSetu.sol)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
@@ -8,8 +9,9 @@ Decentralized agricultural supply-chain provenance, IoT sensor telemetry bridgin
 
 ---
 
-## Deployed Contract & Network
+## Live App & Deployed Contract
 
+- **Live Web App:** [https://krishisetu-dao.vercel.app](https://krishisetu-dao.vercel.app)
 - **Contract Address:** `0xA79974A617cFD0658bCedD0821A46255d5Df57c9`
 - **Network:** Curtis Testnet (ApeChain, `chainId: 33111`, RPC `https://curtis.rpc.caldera.xyz/http`)
 - **Explorer:** [Curtis Caldera Explorer](https://curtis.explorer.caldera.xyz/address/0xA79974A617cFD0658bCedD0821A46255d5Df57c9)

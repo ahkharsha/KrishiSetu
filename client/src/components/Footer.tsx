@@ -27,7 +27,7 @@ export default function Footer() {
               <h3 className="font-bold text-lg">KrishiSetu</h3>
               <p className="text-primary-300 text-sm">{t('footerText')}</p>
               <p className="text-primary-400 text-xs mt-1">
-                Built for Project-I Coursework (VIT Chennai)
+                Decentralized Agricultural Provenance & IoT Platform
               </p>
             </div>
           </div>
